@@ -1,0 +1,25 @@
+This are the main functionalities you can find on this package-library.
+
+- [Introduction](https://github.com/kikoseijo/kLaravel/wiki)
+- [Installation](https://github.com/kikoseijo/kLaravel/wiki/A)-Installation)
+- [CRUD Generator](https://github.com/kikoseijo/kLaravel/wiki/B)-CRUD-Generator)
+- [Swagger Generator](https://github.com/kikoseijo/kLaravel/wiki/C)-Swagger-generator)
+- [KrudControllerTrait](https://github.com/kikoseijo/kLaravel/wiki/KrudControllerTrait)
+- [Eloquent Repository](https://github.com/kikoseijo/kLaravel/wiki/EloquentRepository)
+- [Helper functions](https://github.com/kikoseijo/kLaravel/wiki/Extras---Helpers)
+
+
+
+
+***Thanks:***  
+[Ethereal](https://github.com/kevupton/ethereal) for providing an excellent implementation on dynamic methods and inteligence.  
+[Laravel Swagger](https://github.com/kevupton/laravel-swagger) excellent dynamic Swagger generation system.
+
+***Credits:***   
+[DevOps](https://sunnyface.com "Programador ios málaga Marbella") Web development  
+[AppDev](https://gestorapp.com "Gestor de aplicaciones moviles en málaga, mijas, marbella") Mobile aplications  
+[SocialApp](https://sosvecinos.com "Plataforma móvil para la gestion de comunidades") Residents mobile application  
+[KikoSeijo.com](https://kikoseijo.com "Programador freelance movil y Laravel") Freelance senior programmer
+
+---
+<div dir=rtl markdown=1>***!Happy Days***</div>
