@@ -13,12 +13,16 @@ This are the main functionalities you can find on this package-library.
 
 ### ***Thanks:***  
 
+Some packages serve for inspiration, others take off time on development, to all of them: a big thank you!
+
 [Ethereal](https://github.com/kevupton/ethereal) for providing an excellent implementation on dynamic methods and inteligence.  
 [Laravel Swagger](https://github.com/kevupton/laravel-swagger) excellent dynamic Swagger generation system.
-
+[OzanKurt Repoist](https://github.com/OzanKurt/Repoist)
 
 
 ### ***Credits:***   
+
+Special thanks to supporters and clients that provide me with enough time to work on contributing to develop this packages for the WWW.
 
 
 [DevOps](https://sunnyface.com "Programador ios málaga Marbella") Web development  
