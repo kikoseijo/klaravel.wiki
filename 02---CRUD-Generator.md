@@ -1,4 +1,3 @@
-### Page content
 
 - [Command example](#command-example)
 - [Batch creation](#batch-creation)
