@@ -6,7 +6,7 @@ Add service provider to configuration in Laravel to be able to run the commands.
 Ksoft\Klaravel\ServiceProvider::class,
 ```
 
-#### for Lumen
+## Lumen
 
 Enable facades, eloquent, configuration handler and service provider.
 
@@ -23,7 +23,7 @@ $app->configure('ksoft');
  */
 ...
 $app->register(Ksoft\Klaravel\ServiceProvider::class);
-...
+
 
 
 ```
