@@ -5,7 +5,7 @@ The ksof:config can write a `BaseKrudController.php` in your `App/Http/Controlle
 
 Just use it in your Class.
 
-````php
+```php
 <?php
 
 namespace App\Http\Controllers;
