@@ -3,6 +3,18 @@ The main purpose of this package its to generate on the fly several classes insi
 on a clean an easy way will provide by default with full CRUD with Swagger generation on a clever and simple
 way.
 
+This are the main functionalities you can find on this package-library.
+
+- [Introduction](https://github.com/kikoseijo/kLaravel/wiki)
+- [Installation](https://github.com/kikoseijo/kLaravel/wiki/A)-Installation)
+- [CRUD Generator](https://github.com/kikoseijo/kLaravel/wiki/B)-CRUD-Generator)
+- [Swagger Generator](https://github.com/kikoseijo/kLaravel/wiki/C)-Swagger-generator)
+- [KrudControllerTrait](https://github.com/kikoseijo/kLaravel/wiki/KrudControllerTrait)
+- [Eloquent Repository](https://github.com/kikoseijo/kLaravel/wiki/EloquentRepository)
+- [Helper functions](https://github.com/kikoseijo/kLaravel/wiki/Extras---Helpers)
+
+
+
 ### Example:
 
 We are going to create a full CRUD for the models *Role* inside a Subfolder
