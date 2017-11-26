@@ -1,10 +1,9 @@
-## What this package provides
 
 The main purpose of this package its to generate on the fly several classes inside your projects,
 on a clean an easy way will provide by default with full CRUD with Swagger generation on a clever and simple
 way.
 
-#### Example:
+### Example:
 
 We are going to create a full CRUD for the models *Role* inside a Subfolder
 called *Admin* and route prefix *v1* crud using the console
