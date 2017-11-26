@@ -1,3 +1,12 @@
+This pacakage just reads Swagger-php annotations. its a wrapper over that library, but its handy to have it all in a single package.
+
+You don't need commands on production, you can just use on local and upload generated JSON
+
+```php
+if ($app->environment() == 'local') {
+  $app->register(Ksoft\Klaravel\ServiceProvider::class);
+```
+
 ### Configuration
 
 set the configuration as per your need, but the default should work well.
@@ -34,9 +43,9 @@ return [
       ],
     ],
 
-``
+```
 
-### Generation
+### Json Generation
 
 Run the following command in the console on your project root folder:
 
