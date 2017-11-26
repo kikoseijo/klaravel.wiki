@@ -15,7 +15,7 @@ This are the main functionalities you can find on this package-library.
 
 Some packages serve for inspiration, others take off time on development, to all of them: a big thank you!
 
-[Ethereal](https://github.com/kevupton/ethereal) for providing an excellent implementation on dynamic methods and inteligence.  
+[Kevupton Ethereal](https://github.com/kevupton/ethereal) for providing an excellent implementation on dynamic methods and inteligence.  
 [Laravel Swagger](https://github.com/kevupton/laravel-swagger) excellent dynamic Swagger generation system.  
 [OzanKurt Repoist](https://github.com/OzanKurt/Repoist) Clean and extended Models functionality.
 
