@@ -35,7 +35,9 @@ class BaseKrudController extends Controller
 }
 ```
 
+## KrudControllerTrait.php
 
+This are all your methods your controller has extended functionality just by using it.
 
 ```php
 <?php
