@@ -1,9 +1,9 @@
 This are the main functionalities you can find on this package-library.
 
 - [Introduction](https://github.com/kikoseijo/kLaravel/wiki)
-- [Installation](https://github.com/kikoseijo/kLaravel/wiki/A)-Installation)
-- [CRUD Generator](https://github.com/kikoseijo/kLaravel/wiki/B)-CRUD-Generator)
-- [Swagger Generator](https://github.com/kikoseijo/kLaravel/wiki/C)-Swagger-generator)
+- [Installation](https://github.com/kikoseijo/kLaravel/wiki/A-Installation)
+- [CRUD Generator](https://github.com/kikoseijo/kLaravel/wiki/B-CRUD-Generator)
+- [Swagger Generator](https://github.com/kikoseijo/kLaravel/wiki/C-Swagger-generator)
 - [KrudControllerTrait](https://github.com/kikoseijo/kLaravel/wiki/KrudControllerTrait)
 - [Eloquent Repository](https://github.com/kikoseijo/kLaravel/wiki/EloquentRepository)
 - [Helper functions](https://github.com/kikoseijo/kLaravel/wiki/Extras---Helpers)
