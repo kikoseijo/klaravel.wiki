@@ -3,9 +3,9 @@
 ```php
 // does a va_dump from \DB::listen
 dbDump($simple = true);
-logi($string); // \Log::info
-loge($string); // \Log::error
-logc($string); // \Log::critical
+logi(string|array); // \Log::info
+loge(string|array); // \Log::error
+logc(string|array); // \Log::critical
 ```
 
 ## Routing
@@ -19,6 +19,6 @@ logc($string); // \Log::critical
  * @param $name
  * @param array $exclude
  */
-resource($path, $controller, $name, $exclude = []); 
+resource($path, $controller, $name, $exclude = []);
 
 ``
