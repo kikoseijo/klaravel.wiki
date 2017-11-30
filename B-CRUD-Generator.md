@@ -1,19 +1,24 @@
+When you create a new Model you might want to have a full working API CRUD out of the box, well, you in the right place, this is what this package does.
 
-- [Command example](#command-example)
+> If you are not using Lumen, this package requires you to implement the responses, replace LumentJsonResponse, with your own to be able to respond something different than Jsons responses, open an [issue](https://github.com/kikoseijo/kLaravel/issues), ill be able to help.
+
+### Index of content
+
+- [Controller and Interactions](#controller-and-interactions)
+- [Routes](#routes)
+- [Swagger](#swagger)
+- [Advanced example](#advanced-example)
 - [Batch creation](#batch-creation)
-- [What this crud does?](#what-this-krud-does)
 
-## Description
+## Your 1st CRUD
 
-When you create a new Model you might want to have a full working API krud out of the box, this is what this package does.  
-
-Start by running this on the console:
+Start by running this following command the console, (always at the root of your project, of course):
 
 ```
 php artisan ksoft:krud --help
 ```
 
-Will print all posible options you can choose from, will be somehting like this:
+Will output all possible options you can use when creating the CRUD, will look similar to this:
 
 ```bash
 Usage:
@@ -28,13 +33,13 @@ Options:
   -P, --prefix[=PREFIX]  Route prefix
 ```
 
-The only required argument in the Model, for this we use the table name, the model will be auto generated for you, for example:
+The only required argument its the table name, now we are going to generate a CRUD, for example:
 
 ```
 php artisan ksoft:krud users
 ```
 
-Will give an output similar to this:
+Will give you an output similar to this:
 
 ```
 -------- [CONTRACT] => [INTERACTION] AppServiceProvider.php ----------
@@ -49,10 +54,10 @@ Route for model user created in /routes/api.php
 ```
 
 
-This command generates for your several files, a ***Controller*** for your model that extends from `App\Http\Controllers\BaseKrudController` (you might need to publish this file also with `ksoft:publish`),
-a ***Repository*** that extends EloquentRepo `Ksoft\Klaravel\Repositories\EloquentRepo` and implements its own Contract, ***2 interactions*** one for Create another for Update, also them Contracts.
+This command generates several files, a ***Controller*** for your model that extends from `App\Http\Controllers\BaseKrudController` (you might need to publish this file also with `ksoft:publish`),
+a ***Repository*** that extends EloquentRepo `Ksoft\Klaravel\Repositories\EloquentRepo` and implements its own Contract, ***2 interactions*** the Create Interaction and the Update Interaction, will also generate the Contracts.
 
-### Controller and Interactions
+## Controller and Interactions
 
 If you go ahead and start using Contracts (they really help maintainability) then register the contracts in your App service provider, otherwise change references and delete the files.
 
@@ -75,7 +80,7 @@ if you dont register the services contracts, you will find an excepcion like thi
 Target [App\Contracts\Repositories\userRepository] is not instantiable while building [App\Http\Controllers\UserController].
 ```
 
-### Routes
+## Routes
 
 You will also find a function able to generate your routes at runtime, this functionality comes from a dependancy from another package [kevupton/ethereal](https://github.com/kevupton/ethereal), you will find this in  `routes/api.php` with the API routes to start building your recently created model CRUD.
 
@@ -97,9 +102,17 @@ This provides you with the following:
 |        | GET|HEAD | api/user/{id}/edit | user.edit    | App\Http\Controllers\UserController@edit    | api        |
 +--------+----------+--------------------+--------------+---------------------------------------------+------------+
 
+## Swagger
 
+This package also provides all Swagger annotations of your CRUD, you can simple run swagger over the files and will be able to collect he specs of the full CRUD out of the Controller.
 
-### Advanced example:
+Only requirement its that you move model specs from controller file to the model, complete the model with your other properties and you are done.
+
+For more info about this functionality move to [Swagger Generator](https://github.com/kikoseijo/kLaravel/wiki/C-Swagger-generator) section in this Wiki, or run your favorite generator, this package uses [Swagger-php](https://github.com/zircote/swagger-php) package from [http://zircote.com/swagger-php/](http://zircote.com/swagger-php/)
+
+> this package does not provide views or endpoints to view swagger, you can try [kevupton/auto-swagger-ui](https://github.com/kevupton/auto-swagger-ui)
+
+## Advanced example:
 
 Lets create a full CRUD for a model named *Role* inside a Subfolder
 called *Admin*, we want our routes to have a prefix of *v1*, we doing this using our crud command from the console in the project directory.
@@ -110,7 +123,7 @@ $ php artisan make:krud roles --folder=Admin --prefix=v1
 
 > ***Pay attention we using table name, will serve to generate the models files in a future release.***
 
-### Batch creation
+## Batch creation
 
 We could make this even more cool, imagin you allready migrations and so, lets generate all CRUD for given models,add this to your route file and visiting `/krud`, configure to your needs.
 
