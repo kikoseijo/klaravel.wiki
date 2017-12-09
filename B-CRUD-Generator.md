@@ -174,9 +174,9 @@ Isn´t this Cool?
 
 # Troubleshooting
 
-### Lumen responses
+### Responses customisation
 
-You can remove LumenResponsesTrait, only requirement its to implement the following functions:
+You can safely remove LumenResponsesTrait and implement your own responses, this can be done easy by implement the following functions:
 
 ```php
 protected function successResponse($data)
