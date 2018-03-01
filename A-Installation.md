@@ -1,6 +1,6 @@
 Install using composer.
 
-```
+```bash
 composer require ksoft/klaravel
 ```
 
