@@ -10,7 +10,7 @@
 
 This are traits you can add to your controllers (KRUD based) to provide extra functionality. 
 
-#### CanChangeStatuses [view](https://github.com/kikoseijo/klaravel/blob/master/src/Traits/Controllers/CanChangeStatuses.php)
+#### CanChangeStatuses [view source](https://github.com/kikoseijo/klaravel/blob/master/src/Traits/Controllers/CanChangeStatuses.php)
 
 ```php
 /**
@@ -35,7 +35,7 @@ This are traits you can add to your controllers (KRUD based) to provide extra fu
  */
 ```
 
-#### CanUploadMedia [view](https://github.com/kikoseijo/klaravel/blob/master/src/Traits/Controllers/CanUploadMedia.php)
+#### CanUploadMedia [view source](https://github.com/kikoseijo/klaravel/blob/master/src/Traits/Controllers/CanUploadMedia.php)
 
 ```php
 /**
@@ -58,19 +58,19 @@ This are traits you can add to your controllers (KRUD based) to provide extra fu
  */
 ```
 
-#### CallsInteractions [view](https://github.com/kikoseijo/klaravel/blob/master/src/Traits/Controllers/CallsInteractions.php)
-#### KrudControllerTrait [view](https://github.com/kikoseijo/klaravel/blob/master/src/Traits/Controllers/KrudControllerTrait.php)
+#### CallsInteractions [view source](https://github.com/kikoseijo/klaravel/blob/master/src/Traits/Controllers/CallsInteractions.php)
+#### KrudControllerTrait [view source](https://github.com/kikoseijo/klaravel/blob/master/src/Traits/Controllers/KrudControllerTrait.php)
 
 ### Model traits
 
-#### ActiveScope [view](https://github.com/kikoseijo/klaravel/blob/master/src/Traits/Models/ActiveScope.php)
-#### HasLogs [view](https://github.com/kikoseijo/klaravel/blob/master/src/Traits/Models/HasLogs.php)
+#### ActiveScope [view source](https://github.com/kikoseijo/klaravel/blob/master/src/Traits/Models/ActiveScope.php)
+#### HasLogs [view source](https://github.com/kikoseijo/klaravel/blob/master/src/Traits/Models/HasLogs.php)
 
 ### Repositories traits
 
-#### QueryFiltersTrait [view](https://github.com/kikoseijo/klaravel/blob/master/src/Traits/Repositories/QueryFiltersTrait.php)
+#### QueryFiltersTrait [view source](https://github.com/kikoseijo/klaravel/blob/master/src/Traits/Repositories/QueryFiltersTrait.php)
 
 ### Responses traits
 
-#### JsonTrait [view](https://github.com/kikoseijo/klaravel/blob/master/src/Traits/Responses/JsonTrait.php)
-#### LumenResponsesTrait [view](https://github.com/kikoseijo/klaravel/blob/master/src/Traits/Responses/LumenResponsesTrait.php)
+#### JsonTrait [view source](https://github.com/kikoseijo/klaravel/blob/master/src/Traits/Responses/JsonTrait.php)
+#### LumenResponsesTrait [view source](https://github.com/kikoseijo/klaravel/blob/master/src/Traits/Responses/LumenResponsesTrait.php)
