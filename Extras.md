@@ -7,13 +7,13 @@
 
 #### Google Maps
 
-```html
+```
 <section class="my-map-wrapper container-fluid">
   <div id="google_map"></div>
 </section>
 ```
 
-```php
+```
 @push('scripts')
     @include('klaravel::ui.map.script', [
         'elementID' => 'google_map',
