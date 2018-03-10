@@ -7,6 +7,9 @@
 
 #### Google Maps
 
+Simple way to show a map, remember `google_map` div should have a width and a height. Not all fields in the map are necessary, just need to provide latitude longitude, elementID and keys.
+
+
 ```html
 <section class="my-map-wrapper container-fluid">
   <div id="google_map"></div>
