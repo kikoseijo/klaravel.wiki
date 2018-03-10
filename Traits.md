@@ -8,7 +8,7 @@
 
 ### Controller traits
 
-This are traits you can add to your controllers (KRUD based) to provide extra functionality. 
+This are traits you can add to your controllers ([KRUD](https://github.com/kikoseijo/klaravel/wiki/B-CRUD-Generator) based) to provide extra functionality. 
 
 #### CanChangeStatuses [view source](https://github.com/kikoseijo/klaravel/blob/master/src/Traits/Controllers/CanChangeStatuses.php)
 
