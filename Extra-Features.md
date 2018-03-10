@@ -22,7 +22,8 @@
         'lat' => config('ksoft.maps.latitude'),
         'lng' => config('ksoft.maps.longitude'),
         'marker' => config('ksoft.maps.maps_marker_image'),
-        'title' => config('ksoft.contact.name')
+        'title' => config('ksoft.contact.name'),
+        'styles' => json_encode(config('ksoft.app.map_style'))
     ])
 @endpush
 ```
