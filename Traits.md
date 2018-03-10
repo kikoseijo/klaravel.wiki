@@ -12,38 +12,35 @@ This are traits you can add to your controllers (KRUD based) to provide extra fu
 
 #### CanChangeStatuses [view source](https://github.com/kikoseijo/klaravel/blob/master/src/Traits/Controllers/CanChangeStatuses.php)
 
-Controller
-
 ```php
+// for controller
 protected $changeableStatus = [
            'active' => 'bool', // for booleans you can send true, on, 1
            'status' => ['A','B','C'] // for enums, must exist in array.
 ];
 ```
-Routes
+
 
 ```php
+// for Routes
  Route::get('MODEL/change-status/{id}/{key}/{status}/', 'YOUR__Controller@changeStatus')->name('MODEL.status_change');
 ```
 
-Blade
-
 ```blade
- <a href="{{route($model_name.'.status_change',[$item->id,'active', $item->active ? '0' : '1'])}}">
-  <i class="fas fa-circle text-{{ $item->active ? 'success' : 'danger' }}"></i>
- </a>
+<a href="{{route($model_name.'.status_change',[$item->id,'active', $item->active ? '0' : '1'])}}">
+    <i class="fas fa-circle text-{{ $item->active ? 'success' : 'danger' }}"></i>
+</a>
 ```
 
 #### CanUploadMedia [view source](https://github.com/kikoseijo/klaravel/blob/master/src/Traits/Controllers/CanUploadMedia.php)
 
-Routes 
+
 
 ```php
+// for routes
 Route::post('MODEL_PATH/{id}/media-upload', 'MODELController@upload')->name('MODEL_PATH.media.upload');
 Route::get('MODEL_PATH/{id}/remove-media/{media?}', 'MODELController@remove')->name('MODEL_PATH.media.remove');
 ```
-
-Views (blades)
 
 ```vue
  <file-upload-component
