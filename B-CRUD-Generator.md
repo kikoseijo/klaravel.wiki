@@ -15,7 +15,7 @@ When you create a new Model you might want to have a full working API CRUD out o
 
 Start by running this following command the console, (always at the root of your project, of course):
 
-```
+```bash
 php artisan ksoft:krud --help
 ```
 
@@ -36,13 +36,13 @@ Options:
 
 The only required argument its the table name, now we are going to generate a CRUD, for example:
 
-```
+```bash
 php artisan ksoft:krud users
 ```
 
 Will give you an output similar to this:
 
-```
+```bash
 -------- [CONTRACT] => [INTERACTION] AppServiceProvider.php ----------
 // user
 'Contracts\Repositories\UserRepository' => 'Repositories\UserRepository',
@@ -62,7 +62,7 @@ a ***Repository*** that extends EloquentRepo `Ksoft\Klaravel\Repositories\Eloque
 
 If you go ahead and start using Contracts (they really help maintainability) then register the contracts in your App service provider, otherwise change references and delete the files.
 
-```
+```php
 $services = [
     'Contracts\Repositories\UserRepository' => 'Repositories\UserRepository',
     'Contracts\Interactions\UserUpdate' => 'Interactions\UserUpdate',
@@ -76,7 +76,7 @@ foreach ($services as $key => $value) {
 
 if you dont register the services contracts, you will find an excepcion like this:
 
-```
+```php
 [Illuminate\Contracts\Container\BindingResolutionException]                                                                   
 Target [App\Contracts\Repositories\userRepository] is not instantiable while building [App\Http\Controllers\UserController].
 ```
@@ -85,15 +85,14 @@ Target [App\Contracts\Repositories\userRepository] is not instantiable while bui
 
 You will also find a function able to generate your routes at runtime, this functionality comes from a dependancy from another package [kevupton/ethereal](https://github.com/kevupton/ethereal), you will find this in  `routes/api.php` with the API routes to start building your recently created model CRUD.
 
-```
+```php
 lumen_resource($router, '/user', 'user', 'UserController');
 ```
 
 This provides you with the following:
 
-+--------+----------+--------------------+--------------+---------------------------------------------+------------+
-| Domain | Method   | URI                | Name         | Action                                      | Middleware |
-+--------+----------+--------------------+--------------+---------------------------------------------+------------+
+| Domain | Method   | URI                | Name         | Action                                      | Middleware 
+|--------+----------+--------------------+--------------+---------------------------------------------+-----------
 |        | GET|HEAD | api/user           | user.index   | App\Http\Controllers\UserController@index   | api        |
 |        | POST     | api/user           | user.store   | App\Http\Controllers\UserController@store   | api        |
 |        | GET|HEAD | api/user/create    | user.create  | App\Http\Controllers\UserController@create  | api        |
@@ -101,7 +100,7 @@ This provides you with the following:
 |        | PUT      | api/user/{id}      | user.update  | App\Http\Controllers\UserController@update  | api        |
 |        | DELETE   | api/user/{id}      | user.destroy | App\Http\Controllers\UserController@destroy | api        |
 |        | GET|HEAD | api/user/{id}/edit | user.edit    | App\Http\Controllers\UserController@edit    | api        |
-+--------+----------+--------------------+--------------+---------------------------------------------+------------+
+|--------+----------+--------------------+--------------+---------------------------------------------+------
 
 ## Swagger
 
@@ -110,8 +109,6 @@ This package also provides all Swagger annotations of your CRUD, you can simple 
 Only requirement its that you move model specs from controller file to the model, complete the model with your other properties and you are done.
 
 For more info about this functionality move to [Swagger Generator](https://github.com/kikoseijo/kLaravel/wiki/C-Swagger-generator) section in this Wiki, or run your favorite generator, this package uses [Swagger-php](https://github.com/zircote/swagger-php) package from [http://zircote.com/swagger-php/](http://zircote.com/swagger-php/)
-
-> this package does not provide views or endpoints to view swagger, you can try [kevupton/auto-swagger-ui](https://github.com/kevupton/auto-swagger-ui)
 
 ## Advanced example:
 
