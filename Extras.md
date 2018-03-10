@@ -1,8 +1,11 @@
-# Cool features
+### Extra Cool features
+
 
 - [Google Maps](#google-maps)
 
-### Google Maps
+
+
+#### Google Maps
 
 ```html
 <section class="my-map-wrapper container-fluid">
